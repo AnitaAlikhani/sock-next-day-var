@@ -1,0 +1,86 @@
+8 runs to do, at most 8 at the same time, on GPUs ['0', '1', '2', '3', '4', '5', '6', '7']
+[   0.0 min] started idx_plain_seed0 on GPU 0
+[   0.0 min] started idx_corr_seed0 on GPU 1
+[   0.0 min] started idx_score3_seed0 on GPU 2
+[   0.0 min] started idx_corr_score3_seed0 on GPU 3
+[   0.0 min] started fi_plain_seed0 on GPU 4
+[   0.0 min] started fi_corr_seed0 on GPU 5
+[   0.0 min] started fi_score3_seed0 on GPU 6
+[   0.0 min] started fi_corr_score3_seed0 on GPU 7
+[  43.8 min] finished idx_plain_seed0 after 43.8 min
+[  43.8 min] finished idx_corr_seed0 after 43.8 min
+[  43.8 min] finished fi_plain_seed0 after 43.8 min
+[  44.0 min] finished fi_corr_seed0 after 44.0 min
+[  45.3 min] finished idx_score3_seed0 after 45.3 min
+[  45.5 min] finished fi_score3_seed0 after 45.5 min
+[  45.8 min] finished idx_corr_score3_seed0 after 45.8 min
+[  45.8 min] finished fi_corr_score3_seed0 after 45.8 min
+
+finished 8 runs, failed 0
+8 runs to do, at most 8 at the same time, on GPUs ['0', '1', '2', '3', '4', '5', '6', '7']
+[   0.0 min] started idx_pull_seed0 on GPU 0
+[   0.0 min] started idx_score3_pull_seed0 on GPU 1
+[   0.0 min] started idx_score3_narrow_seed0 on GPU 2
+[   0.0 min] started idx_score3_blur_seed0 on GPU 3
+[   0.0 min] started fi_pull_seed0 on GPU 4
+[   0.0 min] started fi_score3_pull_seed0 on GPU 5
+[   0.0 min] started fi_score3_narrow_seed0 on GPU 6
+[   0.0 min] started fi_score3_blur_seed0 on GPU 7
+[  45.5 min] finished idx_score3_narrow_seed0 after 45.5 min
+[  45.5 min] finished idx_score3_blur_seed0 after 45.5 min
+[  45.5 min] finished fi_score3_blur_seed0 after 45.5 min
+[  45.8 min] finished fi_score3_narrow_seed0 after 45.8 min
+[  47.8 min] finished idx_pull_seed0 after 47.8 min
+[  47.8 min] finished fi_pull_seed0 after 47.8 min
+[  54.8 min] finished idx_score3_pull_seed0 after 54.8 min
+[  54.8 min] finished fi_score3_pull_seed0 after 54.8 min
+
+finished 8 runs, failed 0
+8 runs to do, at most 8 at the same time, on GPUs ['0', '1', '2', '3', '4', '5', '6', '7']
+[   0.0 min] started idx_score3_narrow3_seed0 on GPU 0
+[   0.0 min] started idx_score3_narrow4_seed0 on GPU 1
+[   0.0 min] started idx_score3_narrow6_seed0 on GPU 2
+[   0.0 min] started idx_score3_narrow8_seed0 on GPU 3
+[   0.0 min] started fi_score3_narrow3_seed0 on GPU 4
+[   0.0 min] started fi_score3_narrow4_seed0 on GPU 5
+[   0.0 min] started fi_score3_narrow6_seed0 on GPU 6
+[   0.0 min] started fi_score3_narrow8_seed0 on GPU 7
+[  45.8 min] finished idx_score3_narrow3_seed0 after 45.8 min
+[  45.8 min] finished idx_score3_narrow4_seed0 after 45.8 min
+[  45.8 min] finished idx_score3_narrow6_seed0 after 45.8 min
+[  45.8 min] finished idx_score3_narrow8_seed0 after 45.8 min
+[  45.8 min] finished fi_score3_narrow4_seed0 after 45.8 min
+[  45.8 min] finished fi_score3_narrow6_seed0 after 45.8 min
+[  45.8 min] finished fi_score3_narrow8_seed0 after 45.8 min
+[  46.0 min] finished fi_score3_narrow3_seed0 after 46.0 min
+
+finished 8 runs, failed 0
+skip idx_score3_narrow_seed0: already finished
+skip fi_score3_narrow_seed0: already finished
+7 runs to do, at most 7 at the same time, on GPUs ['0', '1', '2', '3', '4', '5', '6']
+[   0.0 min] started fx_score3_narrow_seed0 on GPU 0
+[   0.0 min] started idx_score3_narrow_seed1 on GPU 1
+[   0.0 min] started fx_score3_narrow_seed1 on GPU 2
+[   0.0 min] started fi_score3_narrow_seed1 on GPU 3
+[   0.0 min] started idx_score3_narrow_seed2 on GPU 4
+[   0.0 min] started fx_score3_narrow_seed2 on GPU 5
+[   0.0 min] started fi_score3_narrow_seed2 on GPU 6
+skip idx_score3_narrow_seed0: already finished
+skip fi_score3_narrow_seed0: already finished
+7 runs to do, at most 7 at the same time, on GPUs ['0', '1', '2', '3', '4', '5', '6']
+[   0.0 min] started fx_score3_narrow_seed0 on GPU 0
+[   0.0 min] started idx_score3_narrow_seed1 on GPU 1
+[   0.0 min] started fx_score3_narrow_seed1 on GPU 2
+[   0.0 min] started fi_score3_narrow_seed1 on GPU 3
+[   0.0 min] started idx_score3_narrow_seed2 on GPU 4
+[   0.0 min] started fx_score3_narrow_seed2 on GPU 5
+[   0.0 min] started fi_score3_narrow_seed2 on GPU 6
+[  33.0 min] finished fx_score3_narrow_seed0 after 33.0 min
+[  33.0 min] finished idx_score3_narrow_seed1 after 33.0 min
+[  33.0 min] finished fx_score3_narrow_seed1 after 33.0 min
+[  33.0 min] finished fi_score3_narrow_seed1 after 33.0 min
+[  33.0 min] finished idx_score3_narrow_seed2 after 33.0 min
+[  33.0 min] finished fx_score3_narrow_seed2 after 33.0 min
+[  33.0 min] finished fi_score3_narrow_seed2 after 33.0 min
+
+finished 7 runs, failed 0

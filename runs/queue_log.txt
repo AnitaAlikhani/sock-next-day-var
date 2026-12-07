@@ -1,0 +1,62 @@
+3 runs to do, at most 3 at the same time, on GPUs ['0']
+[   0.0 min] started st_seed0 on GPU 0
+[   0.0 min] started st_seed1 on GPU 0
+[   0.0 min] started st_seed2 on GPU 0
+18 runs to do, at most 3 at the same time, on GPUs ['0', '1', '2']
+[   0.0 min] started idx_seed0 on GPU 0
+[   0.0 min] started fx_seed0 on GPU 1
+[   0.0 min] started it_seed0 on GPU 2
+[  10.3 min] finished fx_seed0 after 10.3 min
+[  10.3 min] finished it_seed0 after 10.3 min
+[  10.3 min] started fi_seed0 on GPU 1
+[  10.3 min] started ph_seed0 on GPU 2
+[  15.0 min] finished idx_seed0 after 15.0 min
+[  15.0 min] started st_seed0 on GPU 0
+[ 107.5 min] finished ph_seed0 after 97.3 min
+[ 107.5 min] started idx_seed1 on GPU 2
+[ 107.8 min] finished fi_seed0 after 97.5 min
+[ 107.8 min] started fx_seed1 on GPU 1
+[ 113.0 min] finished st_seed0 after 98.0 min
+[ 113.0 min] started it_seed1 on GPU 0
+[ 204.8 min] finished idx_seed1 after 97.3 min
+[ 204.8 min] started fi_seed1 on GPU 2
+[ 205.0 min] finished fx_seed1 after 97.3 min
+[ 205.0 min] started ph_seed1 on GPU 1
+[ 210.5 min] finished it_seed1 after 97.5 min
+[ 210.5 min] started st_seed1 on GPU 0
+[ 302.0 min] finished fi_seed1 after 97.3 min
+[ 302.0 min] started idx_seed2 on GPU 2
+[ 302.5 min] finished ph_seed1 after 97.5 min
+[ 302.5 min] started fx_seed2 on GPU 1
+[ 308.0 min] finished st_seed1 after 97.5 min
+[ 308.0 min] started it_seed2 on GPU 0
+[ 399.3 min] finished idx_seed2 after 97.3 min
+[ 399.3 min] started fi_seed2 on GPU 2
+[ 399.8 min] finished fx_seed2 after 97.3 min
+[ 399.8 min] started ph_seed2 on GPU 1
+[ 405.5 min] finished it_seed2 after 97.5 min
+[ 405.5 min] started st_seed2 on GPU 0
+skip idx_seed0: already finished
+skip fx_seed0: already finished
+skip it_seed0: already finished
+skip fi_seed0: already finished
+skip ph_seed0: already finished
+skip st_seed0: already finished
+skip idx_seed1: already finished
+skip fx_seed1: already finished
+skip it_seed1: already finished
+skip fi_seed1: already finished
+skip ph_seed1: already finished
+skip st_seed1: already finished
+skip idx_seed2: already finished
+skip fx_seed2: already finished
+skip it_seed2: already finished
+3 runs to do, at most 3 at the same time, on GPUs ['0', '1', '2']
+[   0.0 min] started fi_seed2 on GPU 0
+[   0.0 min] started ph_seed2 on GPU 1
+[   0.0 min] started st_seed2 on GPU 2
+[   5.3 min] finished fi_seed2 after 5.3 min
+[   5.3 min] finished ph_seed2 after 5.3 min
+[  10.3 min] finished st_seed2 after 10.3 min
+
+finished 3 runs, failed 0

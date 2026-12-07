@@ -1,0 +1,95 @@
+{
+ "when": "2026-12-06T20:50:44",
+ "quick": false,
+ "versions": {
+  "fi_corr_score3": [
+   "fi_corr_score3_seed0"
+  ],
+  "fi_corr": [
+   "fi_corr_seed0"
+  ],
+  "fi_plain": [
+   "fi_plain_seed0"
+  ],
+  "fi_pull": [
+   "fi_pull_seed0"
+  ],
+  "fi_score3_blur": [
+   "fi_score3_blur_seed0"
+  ],
+  "fi_score3_narrow3": [
+   "fi_score3_narrow3_seed0"
+  ],
+  "fi_score3_narrow4": [
+   "fi_score3_narrow4_seed0"
+  ],
+  "fi_score3_narrow6": [
+   "fi_score3_narrow6_seed0"
+  ],
+  "fi_score3_narrow8": [
+   "fi_score3_narrow8_seed0"
+  ],
+  "fi_score3_narrow": [
+   "fi_score3_narrow_seed0",
+   "fi_score3_narrow_seed1",
+   "fi_score3_narrow_seed2"
+  ],
+  "fi_score3_pull": [
+   "fi_score3_pull_seed0"
+  ],
+  "fi_score3": [
+   "fi_score3_seed0"
+  ],
+  "fx_score3_narrow": [
+   "fx_score3_narrow_seed0",
+   "fx_score3_narrow_seed1",
+   "fx_score3_narrow_seed2"
+  ],
+  "idx_corr_score3": [
+   "idx_corr_score3_seed0"
+  ],
+  "idx_corr": [
+   "idx_corr_seed0"
+  ],
+  "idx_plain": [
+   "idx_plain_seed0"
+  ],
+  "idx_pull": [
+   "idx_pull_seed0"
+  ],
+  "idx_score3_blur": [
+   "idx_score3_blur_seed0"
+  ],
+  "idx_score3_narrow3": [
+   "idx_score3_narrow3_seed0"
+  ],
+  "idx_score3_narrow4": [
+   "idx_score3_narrow4_seed0"
+  ],
+  "idx_score3_narrow6": [
+   "idx_score3_narrow6_seed0"
+  ],
+  "idx_score3_narrow8": [
+   "idx_score3_narrow8_seed0"
+  ],
+  "idx_score3_narrow": [
+   "idx_score3_narrow_seed0",
+   "idx_score3_narrow_seed1",
+   "idx_score3_narrow_seed2"
+  ],
+  "idx_score3_pull": [
+   "idx_score3_pull_seed0"
+  ],
+  "idx_score3": [
+   "idx_score3_seed0"
+  ]
+ },
+ "seconds": {
+  "fi_score3_narrow": 64,
+  "fx_score3_narrow": 51,
+  "idx_score3_narrow": 49
+ },
+ "device": "cuda",
+ "device_name": "NVIDIA H100 80GB HBM3",
+ "torch": "2.8.0+cu129"
+}

@@ -1,0 +1,28 @@
+{
+ "dataset": "fx",
+ "markets": [
+  "eurusd",
+  "jpyusd",
+  "gbpusd"
+ ],
+ "futures": 1000,
+ "every": 1,
+ "days": [
+  1,
+  2,
+  3,
+  5,
+  10,
+  20
+ ],
+ "silent_days": 10,
+ "generators": [
+  "fx_score3_narrow_seed0",
+  "fx_score3_narrow_seed1",
+  "fx_score3_narrow_seed2"
+ ],
+ "scored_training_days": 2079,
+ "scored_test_days": 2084,
+ "first_test_day": "2017-01-02",
+ "last_test_day": "2024-12-31"
+}

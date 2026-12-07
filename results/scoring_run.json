@@ -1,0 +1,23 @@
+{
+ "when": "2026-12-06T12:50:09",
+ "quick": false,
+ "sets": [
+  "fi",
+  "fx",
+  "idx",
+  "it",
+  "ph",
+  "st"
+ ],
+ "seconds_per_set": {
+  "fi": 129,
+  "fx": 75,
+  "idx": 72,
+  "it": 86,
+  "ph": 107,
+  "st": 116
+ },
+ "device": "cuda",
+ "device_name": "NVIDIA RTX PRO 4500 Blackwell",
+ "torch": "2.8.0+cu129"
+}

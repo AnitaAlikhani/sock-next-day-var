@@ -1,0 +1,2 @@
+gen,loss of the generator's paths,"benefit of true days 1-3, % of loss","benefit of true days 30-32, % of loss","own days 1-3 at real width, % change of loss","wrong 5 known days, % change of loss","replayed real paths, % change of loss"
+fi_corr_score3_seed0,0.0036057564429938793,-0.3902081579398352,-0.03239573603151007,241.52591277908147,51.38045095226158,-22.654983280390805

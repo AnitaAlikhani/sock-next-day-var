@@ -1,0 +1,289 @@
+folder,market,tau,period,method,kind,gen,silent_days,n,breaks_pct,qs_bp,better_than_history_pct
+idx_score3_narrow,sp500,0.05,training,"replayed history, training years",reference,,0,2007,4.9825610363726955,13.730505192134734,0.0
+idx_score3_narrow,sp500,0.05,training,"replayed history, last 250 days",reference,,0,1762,4.824063564131668,12.195468192509384,0.27624681344952107
+idx_score3_narrow,sp500,0.05,training,GARCH,reference,,0,2007,4.9825610363726955,12.10817831571577,11.815492975074825
+idx_score3_narrow,sp500,0.05,training,CAViaR,reference,,0,2007,5.082212257100149,11.73586916500473,14.527040332591646
+idx_score3_narrow,sp500,0.05,training,linear model on the 5 days,reference,,0,2007,5.779770802192327,11.42946332727991,16.758610354504167
+idx_score3_narrow,sp500,0.05,training,small network on the 5 days,reference,,0,2007,4.882909815645242,11.150255135039393,18.792098476998433
+idx_score3_narrow,sp500,0.05,training,SOCK,generator,idx_score3_narrow_seed0,0,2007,5.779770802192327,13.39935008464937,2.4118202706413183
+idx_score3_narrow,sp500,0.05,training,"SOCK, 10 silent days",generator,idx_score3_narrow_seed0,10,2007,5.4808171400099654,13.80621177364006,-0.5513750619219326
+idx_score3_narrow,sp500,0.05,training,SOCK,generator,idx_score3_narrow_seed1,0,2007,5.381165919282512,13.066202047565813,4.838155153602464
+idx_score3_narrow,sp500,0.05,training,"SOCK, 10 silent days",generator,idx_score3_narrow_seed1,10,2007,5.680119581464873,13.126225506516075,4.401001107845682
+idx_score3_narrow,sp500,0.05,training,SOCK,generator,idx_score3_narrow_seed2,0,2007,5.7299451918286,13.242294993733454,3.5556608556613245
+idx_score3_narrow,sp500,0.05,training,"SOCK, 10 silent days",generator,idx_score3_narrow_seed2,10,2007,5.5306427503736915,13.475539686096566,1.856927348778259
+idx_score3_narrow,sp500,0.05,choosing 2017-2018,"replayed history, training years",reference,,0,501,4.39121756487026,11.802620080606042,0.0
+idx_score3_narrow,sp500,0.05,choosing 2017-2018,"replayed history, last 250 days",reference,,0,501,6.986027944111776,11.081206903714648,6.112313807989245
+idx_score3_narrow,sp500,0.05,choosing 2017-2018,GARCH,reference,,0,501,3.3932135728542914,9.398299288468252,20.371076724638016
+idx_score3_narrow,sp500,0.05,choosing 2017-2018,CAViaR,reference,,0,501,3.3932135728542914,9.432094738608544,20.084738183623507
+idx_score3_narrow,sp500,0.05,choosing 2017-2018,linear model on the 5 days,reference,,0,501,4.191616766467066,10.873846642388013,7.869214054802798
+idx_score3_narrow,sp500,0.05,choosing 2017-2018,small network on the 5 days,reference,,0,501,4.191616766467066,10.974662934674635,7.015028360456155
+idx_score3_narrow,sp500,0.05,choosing 2017-2018,SOCK,generator,idx_score3_narrow_seed0,0,501,3.792415169660679,10.92408333955419,7.443573842518703
+idx_score3_narrow,sp500,0.05,choosing 2017-2018,"SOCK, 10 silent days",generator,idx_score3_narrow_seed0,10,501,4.39121756487026,11.958727017850569,-1.3226464647543734
+idx_score3_narrow,sp500,0.05,choosing 2017-2018,SOCK,generator,idx_score3_narrow_seed1,0,501,3.1936127744510974,10.686107396309064,9.459871424071519
+idx_score3_narrow,sp500,0.05,choosing 2017-2018,"SOCK, 10 silent days",generator,idx_score3_narrow_seed1,10,501,3.3932135728542914,10.54295664942942,10.67274403966022
+idx_score3_narrow,sp500,0.05,choosing 2017-2018,SOCK,generator,idx_score3_narrow_seed2,0,501,3.792415169660679,10.751268791309528,8.907778799252252
+idx_score3_narrow,sp500,0.05,choosing 2017-2018,"SOCK, 10 silent days",generator,idx_score3_narrow_seed2,10,501,3.992015968063872,10.953500626343443,7.19433014418438
+idx_score3_narrow,sp500,0.05,judging 2019-2024,"replayed history, training years",reference,,0,1510,5.562913907284768,15.936703688816195,0.0
+idx_score3_narrow,sp500,0.05,judging 2019-2024,"replayed history, last 250 days",reference,,0,1510,4.701986754966887,16.24607887821554,-1.9412746540330872
+idx_score3_narrow,sp500,0.05,judging 2019-2024,GARCH,reference,,0,1510,5.364238410596026,13.248342818428588,16.868989490431463
+idx_score3_narrow,sp500,0.05,judging 2019-2024,CAViaR,reference,,0,1510,5.231788079470199,12.93145328343447,18.8574153354605
+idx_score3_narrow,sp500,0.05,judging 2019-2024,linear model on the 5 days,reference,,0,1510,5.695364238410596,13.701305455282766,14.02672897220365
+idx_score3_narrow,sp500,0.05,judging 2019-2024,small network on the 5 days,reference,,0,1510,6.158940397350993,13.892120622524054,12.8293975103958
+idx_score3_narrow,sp500,0.05,judging 2019-2024,SOCK,generator,idx_score3_narrow_seed0,0,1510,6.291390728476822,15.589694128378515,2.1774236831748284
+idx_score3_narrow,sp500,0.05,judging 2019-2024,"SOCK, 10 silent days",generator,idx_score3_narrow_seed0,10,1510,5.629139072847682,16.054314379393613,-0.7379863042816792
+idx_score3_narrow,sp500,0.05,judging 2019-2024,SOCK,generator,idx_score3_narrow_seed1,0,1510,6.026490066225165,15.158183874673673,4.885074287280999
+idx_score3_narrow,sp500,0.05,judging 2019-2024,"SOCK, 10 silent days",generator,idx_score3_narrow_seed1,10,1510,6.556291390728476,15.224508412779384,4.468899528681103
+idx_score3_narrow,sp500,0.05,judging 2019-2024,SOCK,generator,idx_score3_narrow_seed2,0,1510,6.357615894039735,15.271200749486747,4.175913365299467
+idx_score3_narrow,sp500,0.05,judging 2019-2024,"SOCK, 10 silent days",generator,idx_score3_narrow_seed2,10,1510,5.629139072847682,15.55697673461713,2.3827195486199715
+idx_score3_narrow,sp500,0.05,test,"replayed history, training years",reference,,0,2011,5.271009448035803,14.906780323468963,0.0
+idx_score3_narrow,sp500,0.05,test,"replayed history, last 250 days",reference,,0,2011,5.271009448035803,14.959355427581547,-0.3526925531317504
+idx_score3_narrow,sp500,0.05,test,GARCH,reference,,0,2011,4.873197414221781,12.289182297041156,17.559781318483026
+idx_score3_narrow,sp500,0.05,test,CAViaR,reference,,0,2011,4.773744405768275,12.059658837408717,19.09950656197562
+idx_score3_narrow,sp500,0.05,test,linear model on the 5 days,reference,,0,2011,5.320735952262556,12.996901245804757,12.812150150608492
+idx_score3_narrow,sp500,0.05,test,small network on the 5 days,reference,,0,2011,5.668821481849826,13.165295012572509,11.682504693214613
+idx_score3_narrow,sp500,0.05,test,SOCK,generator,idx_score3_narrow_seed0,0,2011,5.668821481849826,14.427351510178118,3.2161795028000872
+idx_score3_narrow,sp500,0.05,test,"SOCK, 10 silent days",generator,idx_score3_narrow_seed0,10,2011,5.320735952262556,15.033981575747134,-0.8533113758838251
+idx_score3_narrow,sp500,0.05,test,SOCK,generator,idx_score3_narrow_seed1,0,2011,5.320735952262556,14.04405641785584,5.787459712241594
+idx_score3_narrow,sp500,0.05,test,"SOCK, 10 silent days",generator,idx_score3_narrow_seed1,10,2011,5.768274490303331,14.05819442300398,5.692616930357419
+idx_score3_narrow,sp500,0.05,test,SOCK,generator,idx_score3_narrow_seed2,0,2011,5.718547986076579,14.145151067215842,5.109280741556422
+idx_score3_narrow,sp500,0.05,test,"SOCK, 10 silent days",generator,idx_score3_narrow_seed2,10,2011,5.22128294380905,14.410113716096435,3.331816774616214
+idx_score3_narrow,sp500,0.95,training,"replayed history, training years",reference,,0,2007,4.9825610363726955,12.28066851494083,0.0
+idx_score3_narrow,sp500,0.95,training,"replayed history, last 250 days",reference,,0,1762,5.448354143019296,10.77813458804574,-0.14876347030687853
+idx_score3_narrow,sp500,0.95,training,GARCH,reference,,0,2007,4.9825610363726955,9.993208106019114,18.626513745068195
+idx_score3_narrow,sp500,0.95,training,CAViaR,reference,,0,2007,4.9825610363726955,9.332613619820727,24.00565483494208
+idx_score3_narrow,sp500,0.95,training,linear model on the 5 days,reference,,0,2007,5.7299451918286,9.400037305202998,23.456631910821603
+idx_score3_narrow,sp500,0.95,training,small network on the 5 days,reference,,0,2007,4.833084205281515,8.866186126708564,27.803717558845918
+idx_score3_narrow,sp500,0.95,training,SOCK,generator,idx_score3_narrow_seed0,0,2007,5.680119581464873,11.518452561197954,6.206632422457736
+idx_score3_narrow,sp500,0.95,training,"SOCK, 10 silent days",generator,idx_score3_narrow_seed0,10,2007,5.082212257100149,12.04130535887201,1.949105260659112
+idx_score3_narrow,sp500,0.95,training,SOCK,generator,idx_score3_narrow_seed1,0,2007,6.37767812655705,11.36167579712963,7.483246670921384
+idx_score3_narrow,sp500,0.95,training,"SOCK, 10 silent days",generator,idx_score3_narrow_seed1,10,2007,4.9825610363726955,11.395650546370472,7.206594392590537
+idx_score3_narrow,sp500,0.95,training,SOCK,generator,idx_score3_narrow_seed2,0,2007,6.676631788739412,11.65683877397412,5.079770211269441
+idx_score3_narrow,sp500,0.95,training,"SOCK, 10 silent days",generator,idx_score3_narrow_seed2,10,2007,4.534130543099153,11.580890465617605,5.6982081103472915
+idx_score3_narrow,sp500,0.95,choosing 2017-2018,"replayed history, training years",reference,,0,501,1.7964071856287425,9.36926461183723,0.0
+idx_score3_narrow,sp500,0.95,choosing 2017-2018,"replayed history, last 250 days",reference,,0,501,7.385229540918163,8.495453520258526,9.326357273277575
+idx_score3_narrow,sp500,0.95,choosing 2017-2018,GARCH,reference,,0,501,2.19560878243513,7.076431097167344,24.47186209014841
+idx_score3_narrow,sp500,0.95,choosing 2017-2018,CAViaR,reference,,0,501,6.786427145708583,6.960419246496315,25.71007934067262
+idx_score3_narrow,sp500,0.95,choosing 2017-2018,linear model on the 5 days,reference,,0,501,2.9940119760479043,7.219737409524692,22.942325693275876
+idx_score3_narrow,sp500,0.95,choosing 2017-2018,small network on the 5 days,reference,,0,501,2.7944111776447107,7.612280140675699,18.7526400838518
+idx_score3_narrow,sp500,0.95,choosing 2017-2018,SOCK,generator,idx_score3_narrow_seed0,0,501,1.5968063872255487,8.301838602018837,11.392847294224085
+idx_score3_narrow,sp500,0.95,choosing 2017-2018,"SOCK, 10 silent days",generator,idx_score3_narrow_seed0,10,501,1.1976047904191618,9.064688819591609,3.2507972062270074
+idx_score3_narrow,sp500,0.95,choosing 2017-2018,SOCK,generator,idx_score3_narrow_seed1,0,501,1.996007984031936,7.807788698259366,16.665938878544186
+idx_score3_narrow,sp500,0.95,choosing 2017-2018,"SOCK, 10 silent days",generator,idx_score3_narrow_seed1,10,501,1.5968063872255487,8.550809571835378,8.735531270701923
+idx_score3_narrow,sp500,0.95,choosing 2017-2018,SOCK,generator,idx_score3_narrow_seed2,0,501,1.5968063872255487,7.8975202075643445,15.70821686916033
+idx_score3_narrow,sp500,0.95,choosing 2017-2018,"SOCK, 10 silent days",generator,idx_score3_narrow_seed2,10,501,1.3972055888223553,8.726724690083866,6.8579546887977845
+idx_score3_narrow,sp500,0.95,judging 2019-2024,"replayed history, training years",reference,,0,1510,5.1655629139072845,13.334915161957406,0.0
+idx_score3_narrow,sp500,0.95,judging 2019-2024,"replayed history, last 250 days",reference,,0,1510,4.635761589403973,13.600333504444457,-1.9904014331058484
+idx_score3_narrow,sp500,0.95,judging 2019-2024,GARCH,reference,,0,1510,4.701986754966887,9.923892440036392,25.57963571940953
+idx_score3_narrow,sp500,0.95,judging 2019-2024,CAViaR,reference,,0,1510,5.960264900662252,9.660375777238153,27.555776246722473
+idx_score3_narrow,sp500,0.95,judging 2019-2024,linear model on the 5 days,reference,,0,1510,5.695364238410596,10.430038987154887,21.783986920964537
+idx_score3_narrow,sp500,0.95,judging 2019-2024,small network on the 5 days,reference,,0,1510,7.417218543046358,10.887549639484455,18.35306406339152
+idx_score3_narrow,sp500,0.95,judging 2019-2024,SOCK,generator,idx_score3_narrow_seed0,0,1510,7.086092715231788,12.794812957941467,4.050286015742888
+idx_score3_narrow,sp500,0.95,judging 2019-2024,"SOCK, 10 silent days",generator,idx_score3_narrow_seed0,10,1510,5.231788079470199,13.148411509580765,1.3986114655510473
+idx_score3_narrow,sp500,0.95,judging 2019-2024,SOCK,generator,idx_score3_narrow_seed1,0,1510,6.556291390728476,12.553498001046325,5.8599335010420806
+idx_score3_narrow,sp500,0.95,judging 2019-2024,"SOCK, 10 silent days",generator,idx_score3_narrow_seed1,10,1510,4.966887417218543,12.588878365296644,5.594612246121356
+idx_score3_narrow,sp500,0.95,judging 2019-2024,SOCK,generator,idx_score3_narrow_seed2,0,1510,7.417218543046358,13.133686676973648,1.50903460981765
+idx_score3_narrow,sp500,0.95,judging 2019-2024,"SOCK, 10 silent days",generator,idx_score3_narrow_seed2,10,1510,4.56953642384106,12.654714264343689,5.100901575693806
+idx_score3_narrow,sp500,0.95,test,"replayed history, training years",reference,,0,2011,4.326205867727499,12.346953488357107,0.0
+idx_score3_narrow,sp500,0.95,test,"replayed history, last 250 days",reference,,0,2011,5.320735952262556,12.328555845529912,0.149005524678969
+idx_score3_narrow,sp500,0.95,test,GARCH,reference,,0,2011,4.077573346593734,9.214505004542909,25.37021368686636
+idx_score3_narrow,sp500,0.95,test,CAViaR,reference,,0,2011,6.166086524117355,8.98773618404986,27.206851532039156
+idx_score3_narrow,sp500,0.95,test,linear model on the 5 days,reference,,0,2011,5.022376926902039,9.630257241559299,22.00296817639744
+idx_score3_narrow,sp500,0.95,test,small network on the 5 days,reference,,0,2011,6.26553953257086,10.07158244957735,18.428602982309595
+idx_score3_narrow,sp500,0.95,test,SOCK,generator,idx_score3_narrow_seed0,0,2011,5.718547986076579,11.675479217356067,5.438380177217194
+idx_score3_narrow,sp500,0.95,test,"SOCK, 10 silent days",generator,idx_score3_narrow_seed0,10,2011,4.226752859273994,12.131034549021557,1.7487628793544596
+idx_score3_narrow,sp500,0.95,test,SOCK,generator,idx_score3_narrow_seed1,0,2011,5.420188960716062,11.371200457189405,7.90278372788733
+idx_score3_narrow,sp500,0.95,test,"SOCK, 10 silent days",generator,idx_score3_narrow_seed1,10,2011,4.127299850820487,11.582875150217529,6.188395695019722
+idx_score3_narrow,sp500,0.95,test,SOCK,generator,idx_score3_narrow_seed2,0,2011,5.967180507210343,11.829201644067602,4.193357047774848
+idx_score3_narrow,sp500,0.95,test,"SOCK, 10 silent days",generator,idx_score3_narrow_seed2,10,2011,3.7792143212332174,11.67613506160666,5.433068387137063
+idx_score3_narrow,vix,0.05,training,"replayed history, training years",reference,,0,2007,5.032386646736422,73.24909034361968,0.0
+idx_score3_narrow,vix,0.05,training,"replayed history, last 250 days",reference,,0,1762,6.015891032917139,75.94577431720722,-0.6571673556202473
+idx_score3_narrow,vix,0.05,training,GARCH,reference,,0,2007,5.032386646736422,65.06453162226993,11.173597764770971
+idx_score3_narrow,vix,0.05,training,CAViaR,reference,,0,2007,4.932735426008969,59.003215863416706,19.4485343276947
+idx_score3_narrow,vix,0.05,training,linear model on the 5 days,reference,,0,2007,5.7299451918286,60.998305849736916,16.72482816702975
+idx_score3_narrow,vix,0.05,training,small network on the 5 days,reference,,0,2007,4.833084205281515,58.21581053554759,20.52350375622318
+idx_score3_narrow,vix,0.05,training,SOCK,generator,idx_score3_narrow_seed0,0,2007,5.879422022919781,68.41406036177229,6.6008054969225345
+idx_score3_narrow,vix,0.05,training,"SOCK, 10 silent days",generator,idx_score3_narrow_seed0,10,2007,4.384653712007972,70.91255873223803,3.189843860750663
+idx_score3_narrow,vix,0.05,training,SOCK,generator,idx_score3_narrow_seed1,0,2007,5.5306427503736915,67.38067576426015,8.011586972384432
+idx_score3_narrow,vix,0.05,training,"SOCK, 10 silent days",generator,idx_score3_narrow_seed1,10,2007,4.633781763826607,69.24829936602299,5.461898514819142
+idx_score3_narrow,vix,0.05,training,SOCK,generator,idx_score3_narrow_seed2,0,2007,6.776283009466866,69.58997973912557,4.995434874793425
+idx_score3_narrow,vix,0.05,training,"SOCK, 10 silent days",generator,idx_score3_narrow_seed2,10,2007,4.384653712007972,69.12086750451249,5.6358690868941075
+idx_score3_narrow,vix,0.05,choosing 2017-2018,"replayed history, training years",reference,,0,501,6.187624750499002,81.77884460443016,0.0
+idx_score3_narrow,vix,0.05,choosing 2017-2018,"replayed history, last 250 days",reference,,0,501,5.189620758483033,82.15898052742789,-0.4648340592685818
+idx_score3_narrow,vix,0.05,choosing 2017-2018,GARCH,reference,,0,501,5.389221556886228,68.61674668527881,16.094746731648403
+idx_score3_narrow,vix,0.05,choosing 2017-2018,CAViaR,reference,,0,501,4.191616766467066,63.704603150882676,22.10136562942876
+idx_score3_narrow,vix,0.05,choosing 2017-2018,linear model on the 5 days,reference,,0,501,3.1936127744510974,68.23137850053543,16.565978853607866
+idx_score3_narrow,vix,0.05,choosing 2017-2018,small network on the 5 days,reference,,0,501,4.990019960079841,68.56944054782956,16.15259315596276
+idx_score3_narrow,vix,0.05,choosing 2017-2018,SOCK,generator,idx_score3_narrow_seed0,0,501,5.9880239520958085,70.25011282323648,14.097450064205407
+idx_score3_narrow,vix,0.05,choosing 2017-2018,"SOCK, 10 silent days",generator,idx_score3_narrow_seed0,10,501,5.189620758483033,78.07591743440886,4.527976872175943
+idx_score3_narrow,vix,0.05,choosing 2017-2018,SOCK,generator,idx_score3_narrow_seed1,0,501,5.788423153692615,70.60535255120361,13.66305932453985
+idx_score3_narrow,vix,0.05,choosing 2017-2018,"SOCK, 10 silent days",generator,idx_score3_narrow_seed1,10,501,5.189620758483033,75.40203715397355,7.797624778512901
+idx_score3_narrow,vix,0.05,choosing 2017-2018,SOCK,generator,idx_score3_narrow_seed2,0,501,7.784431137724551,73.71095623259139,9.86549566805902
+idx_score3_narrow,vix,0.05,choosing 2017-2018,"SOCK, 10 silent days",generator,idx_score3_narrow_seed2,10,501,5.389221556886228,74.20844984551488,9.257155436144638
+idx_score3_narrow,vix,0.05,judging 2019-2024,"replayed history, training years",reference,,0,1510,4.966887417218543,72.69282340199966,0.0
+idx_score3_narrow,vix,0.05,judging 2019-2024,"replayed history, last 250 days",reference,,0,1510,5.231788079470199,73.16289324750446,-0.6466523427013593
+idx_score3_narrow,vix,0.05,judging 2019-2024,GARCH,reference,,0,1510,4.304635761589404,59.380481633877906,18.31314446888791
+idx_score3_narrow,vix,0.05,judging 2019-2024,CAViaR,reference,,0,1510,4.966887417218543,57.08032582963825,21.477357518530415
+idx_score3_narrow,vix,0.05,judging 2019-2024,linear model on the 5 days,reference,,0,1510,4.503311258278146,59.511497286811284,18.132912574180992
+idx_score3_narrow,vix,0.05,judging 2019-2024,small network on the 5 days,reference,,0,1510,5.033112582781457,61.02544364342592,16.050249821845252
+idx_score3_narrow,vix,0.05,judging 2019-2024,SOCK,generator,idx_score3_narrow_seed0,0,1510,6.158940397350993,65.32233297790913,10.139227064177813
+idx_score3_narrow,vix,0.05,judging 2019-2024,"SOCK, 10 silent days",generator,idx_score3_narrow_seed0,10,1510,4.105960264900662,70.09047925804258,3.5799189275753096
+idx_score3_narrow,vix,0.05,judging 2019-2024,SOCK,generator,idx_score3_narrow_seed1,0,1510,5.76158940397351,65.63798053480173,9.70500599238503
+idx_score3_narrow,vix,0.05,judging 2019-2024,"SOCK, 10 silent days",generator,idx_score3_narrow_seed1,10,1510,4.437086092715232,68.48890366374685,5.783128982354491
+idx_score3_narrow,vix,0.05,judging 2019-2024,SOCK,generator,idx_score3_narrow_seed2,0,1510,8.013245033112582,68.20649472577033,6.171625294314708
+idx_score3_narrow,vix,0.05,judging 2019-2024,"SOCK, 10 silent days",generator,idx_score3_narrow_seed2,10,1510,4.635761589403973,68.36889864256561,5.948214083696057
+idx_score3_narrow,vix,0.05,test,"replayed history, training years",reference,,0,2011,5.271009448035803,74.95642192135206,0.0
+idx_score3_narrow,vix,0.05,test,"replayed history, last 250 days",reference,,0,2011,5.22128294380905,75.40408654797271,-0.5972331858240976
+idx_score3_narrow,vix,0.05,test,GARCH,reference,,0,2011,4.574838388861263,61.68151037119857,17.710172404016532
+idx_score3_narrow,vix,0.05,test,CAViaR,reference,,0,2011,4.773744405768275,58.73063062225061,21.646966174727954
+idx_score3_narrow,vix,0.05,test,linear model on the 5 days,reference,,0,2011,4.17702635504724,61.68387942906677,17.707011823765395
+idx_score3_narrow,vix,0.05,test,small network on the 5 days,reference,,0,2011,5.022376926902039,62.90487797913264,16.078067273361164
+idx_score3_narrow,vix,0.05,test,SOCK,generator,idx_score3_narrow_seed0,0,2011,6.116360019890601,66.5499897170981,11.215092701562511
+idx_score3_narrow,vix,0.05,test,"SOCK, 10 silent days",generator,idx_score3_narrow_seed0,10,2011,4.375932371954252,72.07988976344262,3.837606017170403
+idx_score3_narrow,vix,0.05,test,SOCK,generator,idx_score3_narrow_seed1,0,2011,5.768274490303331,66.87550086310473,10.780825513157799
+idx_score3_narrow,vix,0.05,test,"SOCK, 10 silent days",generator,idx_score3_narrow_seed1,10,2011,4.624564893088015,70.2111711319734,6.330679437123621
+idx_score3_narrow,vix,0.05,test,SOCK,generator,idx_score3_narrow_seed2,0,2011,7.956240676280457,69.57782004397885,7.175638510355665
+idx_score3_narrow,vix,0.05,test,"SOCK, 10 silent days",generator,idx_score3_narrow_seed2,10,2011,4.823470909995027,69.82370478512036,6.847601585915086
+idx_score3_narrow,vix,0.95,training,"replayed history, training years",reference,,0,2007,5.032386646736422,93.19949072819584,0.0
+idx_score3_narrow,vix,0.95,training,"replayed history, last 250 days",reference,,0,1762,5.561861520998865,98.29764105176844,-2.631700763879463
+idx_score3_narrow,vix,0.95,training,GARCH,reference,,0,2007,4.9825610363726955,90.69221269389259,2.6902271833388114
+idx_score3_narrow,vix,0.95,training,CAViaR,reference,,0,2007,5.032386646736422,89.42052850152696,4.054702656787823
+idx_score3_narrow,vix,0.95,training,linear model on the 5 days,reference,,0,2007,5.779770802192327,87.50097803818586,6.114317412558556
+idx_score3_narrow,vix,0.95,training,small network on the 5 days,reference,,0,2007,4.58395615346288,89.47220730863573,3.9992529899441687
+idx_score3_narrow,vix,0.95,training,SOCK,generator,idx_score3_narrow_seed0,0,2007,4.683607374190333,92.55240016217708,0.6943069763180487
+idx_score3_narrow,vix,0.95,training,"SOCK, 10 silent days",generator,idx_score3_narrow_seed0,10,2007,4.683607374190333,93.67558641609159,-0.5108350745008039
+idx_score3_narrow,vix,0.95,training,SOCK,generator,idx_score3_narrow_seed1,0,2007,5.032386646736422,91.94272351052497,1.3484700483354262
+idx_score3_narrow,vix,0.95,training,"SOCK, 10 silent days",generator,idx_score3_narrow_seed1,10,2007,5.23168908819133,92.81233770131762,0.4154025133112582
+idx_score3_narrow,vix,0.95,training,SOCK,generator,idx_score3_narrow_seed2,0,2007,4.733432984554061,92.05896899245136,1.2237424548495301
+idx_score3_narrow,vix,0.95,training,"SOCK, 10 silent days",generator,idx_score3_narrow_seed2,10,2007,5.181863477827604,92.65426612155481,0.5850081394018658
+idx_score3_narrow,vix,0.95,choosing 2017-2018,"replayed history, training years",reference,,0,501,6.387225548902195,120.10686616191056,0.0
+idx_score3_narrow,vix,0.95,choosing 2017-2018,"replayed history, last 250 days",reference,,0,501,6.387225548902195,120.46513932990786,-0.29829532602601017
+idx_score3_narrow,vix,0.95,choosing 2017-2018,GARCH,reference,,0,501,6.387225548902195,121.27084230170664,-0.9691170679842598
+idx_score3_narrow,vix,0.95,choosing 2017-2018,CAViaR,reference,,0,501,5.588822355289421,119.54853625954645,0.4648609361028955
+idx_score3_narrow,vix,0.95,choosing 2017-2018,linear model on the 5 days,reference,,0,501,6.986027944111776,125.07511578727524,-4.136524233899497
+idx_score3_narrow,vix,0.95,choosing 2017-2018,small network on the 5 days,reference,,0,501,6.187624750499002,119.9594859822683,0.12270753900411879
+idx_score3_narrow,vix,0.95,choosing 2017-2018,SOCK,generator,idx_score3_narrow_seed0,0,501,6.187624750499002,119.19017159863519,0.7632324383850086
+idx_score3_narrow,vix,0.95,choosing 2017-2018,"SOCK, 10 silent days",generator,idx_score3_narrow_seed0,10,501,5.588822355289421,119.57125079023743,0.4459490025749968
+idx_score3_narrow,vix,0.95,choosing 2017-2018,SOCK,generator,idx_score3_narrow_seed1,0,501,5.9880239520958085,119.28849042672363,0.6813729816942504
+idx_score3_narrow,vix,0.95,choosing 2017-2018,"SOCK, 10 silent days",generator,idx_score3_narrow_seed1,10,501,5.788423153692615,121.78294074483956,-1.3954860671075764
+idx_score3_narrow,vix,0.95,choosing 2017-2018,SOCK,generator,idx_score3_narrow_seed2,0,501,5.189620758483033,118.99137384864518,0.9287498283084283
+idx_score3_narrow,vix,0.95,choosing 2017-2018,"SOCK, 10 silent days",generator,idx_score3_narrow_seed2,10,501,6.187624750499002,121.23848554352128,-0.942177094259744
+idx_score3_narrow,vix,0.95,judging 2019-2024,"replayed history, training years",reference,,0,1510,5.496688741721854,105.04330317775599,0.0
+idx_score3_narrow,vix,0.95,judging 2019-2024,"replayed history, last 250 days",reference,,0,1510,5.1655629139072845,105.02637046957447,0.01611974078239431
+idx_score3_narrow,vix,0.95,judging 2019-2024,GARCH,reference,,0,1510,5.496688741721854,101.90930911104246,2.9835258145015975
+idx_score3_narrow,vix,0.95,judging 2019-2024,CAViaR,reference,,0,1510,5.695364238410596,99.15432371292005,5.606239795097179
+idx_score3_narrow,vix,0.95,judging 2019-2024,linear model on the 5 days,reference,,0,1510,6.158940397350993,103.28456131884748,1.674301745759399
+idx_score3_narrow,vix,0.95,judging 2019-2024,small network on the 5 days,reference,,0,1510,5.430463576158941,103.32061054302011,1.6399833046193413
+idx_score3_narrow,vix,0.95,judging 2019-2024,SOCK,generator,idx_score3_narrow_seed0,0,1510,5.231788079470199,103.93313990322461,1.0568624947491778
+idx_score3_narrow,vix,0.95,judging 2019-2024,"SOCK, 10 silent days",generator,idx_score3_narrow_seed0,10,1510,5.629139072847682,104.41128988958826,0.6016692821418812
+idx_score3_narrow,vix,0.95,judging 2019-2024,SOCK,generator,idx_score3_narrow_seed1,0,1510,5.364238410596026,104.57811179398308,0.44285677401604273
+idx_score3_narrow,vix,0.95,judging 2019-2024,"SOCK, 10 silent days",generator,idx_score3_narrow_seed1,10,1510,5.960264900662252,104.29333396492355,0.7139619472583902
+idx_score3_narrow,vix,0.95,judging 2019-2024,SOCK,generator,idx_score3_narrow_seed2,0,1510,5.099337748344371,103.54278661614825,1.4284742731943023
+idx_score3_narrow,vix,0.95,judging 2019-2024,"SOCK, 10 silent days",generator,idx_score3_narrow_seed2,10,1510,5.960264900662252,103.64999352705607,1.3264145438592445
+idx_score3_narrow,vix,0.95,test,"replayed history, training years",reference,,0,2011,5.718547986076579,108.7960854030476,0.0
+idx_score3_narrow,vix,0.95,test,"replayed history, last 250 days",reference,,0,2011,5.469915464942814,108.87262765457051,-0.0703538654349023
+idx_score3_narrow,vix,0.95,test,GARCH,reference,,0,2011,5.718547986076579,106.73284373487277,1.896430060448695
+idx_score3_narrow,vix,0.95,test,CAViaR,reference,,0,2011,5.668821481849826,104.23512952388963,4.1922058705158305
+idx_score3_narrow,vix,0.95,test,linear model on the 5 days,reference,,0,2011,6.364992541024366,108.71323749422406,0.07614971486944455
+idx_score3_narrow,vix,0.95,test,small network on the 5 days,reference,,0,2011,5.619094977623073,107.46585002340964,1.2226868041344874
+idx_score3_narrow,vix,0.95,test,SOCK,generator,idx_score3_narrow_seed0,0,2011,5.469915464942814,107.73412094718317,0.9761053919635554
+idx_score3_narrow,vix,0.95,test,"SOCK, 10 silent days",generator,idx_score3_narrow_seed0,10,2011,5.619094977623073,108.188087707204,0.5588415185998619
+idx_score3_narrow,vix,0.95,test,SOCK,generator,idx_score3_narrow_seed1,0,2011,5.519641969169568,108.2429052773262,0.5084559096699803
+idx_score3_narrow,vix,0.95,test,"SOCK, 10 silent days",generator,idx_score3_narrow_seed1,10,2011,5.9174540029835905,108.65051596230688,0.13380025595721712
+idx_score3_narrow,vix,0.95,test,SOCK,generator,idx_score3_narrow_seed2,0,2011,5.121829935355544,107.39148985010198,1.2910350108114033
+idx_score3_narrow,vix,0.95,test,"SOCK, 10 silent days",generator,idx_score3_narrow_seed2,10,2011,6.016907011437096,108.03181078227686,0.7024835663336559
+idx_score3_narrow,gold,0.05,training,"replayed history, training years",reference,,0,2007,4.932735426008969,13.803296532376226,0.0
+idx_score3_narrow,gold,0.05,training,"replayed history, last 250 days",reference,,0,1762,5.50510783200908,13.76686204695692,-1.6417766996941863
+idx_score3_narrow,gold,0.05,training,GARCH,reference,,0,2007,4.932735426008969,13.263090650534684,3.9136004980728
+idx_score3_narrow,gold,0.05,training,CAViaR,reference,,0,2007,4.932735426008969,13.199305347734963,4.375702450676011
+idx_score3_narrow,gold,0.05,training,linear model on the 5 days,reference,,0,2007,5.7299451918286,12.77231330045368,7.4691087705341275
+idx_score3_narrow,gold,0.05,training,small network on the 5 days,reference,,0,2007,5.032386646736422,13.792642137007382,0.07718732509914839
+idx_score3_narrow,gold,0.05,training,SOCK,generator,idx_score3_narrow_seed0,0,2007,4.683607374190333,13.824908946181447,-0.15657429190576444
+idx_score3_narrow,gold,0.05,training,"SOCK, 10 silent days",generator,idx_score3_narrow_seed0,10,2007,5.5306427503736915,13.84912435135383,-0.33200633537149304
+idx_score3_narrow,gold,0.05,training,SOCK,generator,idx_score3_narrow_seed1,0,2007,5.181863477827604,13.639830981649958,1.184250083614835
+idx_score3_narrow,gold,0.05,training,"SOCK, 10 silent days",generator,idx_score3_narrow_seed1,10,2007,5.630293971101146,13.812485804949022,-0.06657302877788318
+idx_score3_narrow,gold,0.05,training,SOCK,generator,idx_score3_narrow_seed2,0,2007,5.181863477827604,13.767188788127948,0.26158783275854747
+idx_score3_narrow,gold,0.05,training,"SOCK, 10 silent days",generator,idx_score3_narrow_seed2,10,2007,5.929247633283508,13.839375338767347,-0.2613781882211619
+idx_score3_narrow,gold,0.05,choosing 2017-2018,"replayed history, training years",reference,,0,501,0.5988023952095809,9.426925042261301,0.0
+idx_score3_narrow,gold,0.05,choosing 2017-2018,"replayed history, last 250 days",reference,,0,501,3.792415169660679,7.560338452411588,19.80058801233411
+idx_score3_narrow,gold,0.05,choosing 2017-2018,GARCH,reference,,0,501,1.996007984031936,7.923279813366518,15.95053765839739
+idx_score3_narrow,gold,0.05,choosing 2017-2018,CAViaR,reference,,0,501,2.3952095808383236,7.806734280138143,17.1868425266964
+idx_score3_narrow,gold,0.05,choosing 2017-2018,linear model on the 5 days,reference,,0,501,2.5948103792415167,8.887871740329349,5.718230488895937
+idx_score3_narrow,gold,0.05,choosing 2017-2018,small network on the 5 days,reference,,0,501,0.7984031936127743,9.382637835429797,0.46979483376564657
+idx_score3_narrow,gold,0.05,choosing 2017-2018,SOCK,generator,idx_score3_narrow_seed0,0,501,0.39920159680638717,9.73385969656309,-3.2559360865371145
+idx_score3_narrow,gold,0.05,choosing 2017-2018,"SOCK, 10 silent days",generator,idx_score3_narrow_seed0,10,501,0.7984031936127743,9.123530048022355,3.218387680805923
+idx_score3_narrow,gold,0.05,choosing 2017-2018,SOCK,generator,idx_score3_narrow_seed1,0,501,0.7984031936127743,9.436670649132866,-0.10338054909606598
+idx_score3_narrow,gold,0.05,choosing 2017-2018,"SOCK, 10 silent days",generator,idx_score3_narrow_seed1,10,501,1.1976047904191618,9.112089687888576,3.3397460249371402
+idx_score3_narrow,gold,0.05,choosing 2017-2018,SOCK,generator,idx_score3_narrow_seed2,0,501,0.5988023952095809,9.579360358095835,-1.6170205570868568
+idx_score3_narrow,gold,0.05,choosing 2017-2018,"SOCK, 10 silent days",generator,idx_score3_narrow_seed2,10,501,1.3972055888223553,9.023090181251872,4.2838450417184815
+idx_score3_narrow,gold,0.05,judging 2019-2024,"replayed history, training years",reference,,0,1510,3.5099337748344372,12.14851716555365,0.0
+idx_score3_narrow,gold,0.05,judging 2019-2024,"replayed history, last 250 days",reference,,0,1510,5.629139072847682,12.038633542637406,0.9045023472314173
+idx_score3_narrow,gold,0.05,judging 2019-2024,GARCH,reference,,0,1510,4.635761589403973,11.851413010869624,2.4456001554366336
+idx_score3_narrow,gold,0.05,judging 2019-2024,CAViaR,reference,,0,1510,4.56953642384106,11.785994310246169,2.984091394589228
+idx_score3_narrow,gold,0.05,judging 2019-2024,linear model on the 5 days,reference,,0,1510,4.701986754966887,12.2985229269022,-1.2347660155091145
+idx_score3_narrow,gold,0.05,judging 2019-2024,small network on the 5 days,reference,,0,1510,3.576158940397351,12.124832511846867,0.1949592150549906
+idx_score3_narrow,gold,0.05,judging 2019-2024,SOCK,generator,idx_score3_narrow_seed0,0,1510,3.1125827814569536,12.178308110331042,-0.24522288910997503
+idx_score3_narrow,gold,0.05,judging 2019-2024,"SOCK, 10 silent days",generator,idx_score3_narrow_seed0,10,1510,4.105960264900662,12.055175961584204,0.7683341324495885
+idx_score3_narrow,gold,0.05,judging 2019-2024,SOCK,generator,idx_score3_narrow_seed1,0,1510,3.774834437086093,12.030040104923229,0.9752388626190212
+idx_score3_narrow,gold,0.05,judging 2019-2024,"SOCK, 10 silent days",generator,idx_score3_narrow_seed1,10,1510,3.708609271523179,11.898503721981912,2.0579749788775525
+idx_score3_narrow,gold,0.05,judging 2019-2024,SOCK,generator,idx_score3_narrow_seed2,0,1510,3.377483443708609,12.068420423650227,0.659312908825882
+idx_score3_narrow,gold,0.05,judging 2019-2024,"SOCK, 10 silent days",generator,idx_score3_narrow_seed2,10,1510,3.9735099337748347,11.97094542718289,1.4616741776045994
+idx_score3_narrow,gold,0.05,test,"replayed history, training years",reference,,0,2011,2.78468423669816,11.470487501819456,0.0
+idx_score3_narrow,gold,0.05,test,"replayed history, last 250 days",reference,,0,2011,5.171556439582297,10.922956844376273,4.773386112458889
+idx_score3_narrow,gold,0.05,test,GARCH,reference,,0,2011,3.9781203381402284,10.872798027304704,5.210671947639067
+idx_score3_narrow,gold,0.05,test,CAViaR,reference,,0,2011,4.027846842366982,10.794642109806524,5.892037212069045
+idx_score3_narrow,gold,0.05,test,linear model on the 5 days,reference,,0,2011,4.17702635504724,11.448828126070277,0.18882698530243713
+idx_score3_narrow,gold,0.05,test,small network on the 5 days,reference,,0,2011,2.8841372451516656,11.44167013845803,0.25123050225071
+idx_score3_narrow,gold,0.05,test,SOCK,generator,idx_score3_narrow_seed0,0,2011,2.4365987071108903,11.569323199690691,-0.8616521124804599
+idx_score3_narrow,gold,0.05,test,"SOCK, 10 silent days",generator,idx_score3_narrow_seed0,10,2011,3.2819492789656888,11.324815641994702,1.2699709563490424
+idx_score3_narrow,gold,0.05,test,SOCK,generator,idx_score3_narrow_seed1,0,2011,3.0333167578319244,11.383954526926722,0.754396662556911
+idx_score3_narrow,gold,0.05,test,"SOCK, 10 silent days",generator,idx_score3_narrow_seed1,10,2011,3.0830432620586774,11.204324989470345,2.320411510904763
+idx_score3_narrow,gold,0.05,test,SOCK,generator,idx_score3_narrow_seed2,0,2011,2.6852312282446547,11.448321421739362,0.19324444646818817
+idx_score3_narrow,gold,0.05,test,"SOCK, 10 silent days",generator,idx_score3_narrow_seed2,10,2011,3.3316757831924413,11.236546880086202,2.039500253987858
+idx_score3_narrow,gold,0.95,training,"replayed history, training years",reference,,0,2007,5.032386646736422,12.135972537682656,0.0
+idx_score3_narrow,gold,0.95,training,"replayed history, last 250 days",reference,,0,1762,5.278093076049943,11.66317071374578,-0.49202022482737195
+idx_score3_narrow,gold,0.95,training,GARCH,reference,,0,2007,5.032386646736422,11.771307937708654,3.004823872513762
+idx_score3_narrow,gold,0.95,training,CAViaR,reference,,0,2007,5.032386646736422,11.722773482918283,3.4047461254660405
+idx_score3_narrow,gold,0.95,training,linear model on the 5 days,reference,,0,2007,5.779770802192327,11.337442934634247,6.579856707560472
+idx_score3_narrow,gold,0.95,training,small network on the 5 days,reference,,0,2007,4.9825610363726955,10.875485150738792,10.386373098900837
+idx_score3_narrow,gold,0.95,training,SOCK,generator,idx_score3_narrow_seed0,0,2007,5.331340308918784,12.032065937025935,0.8561868472764522
+idx_score3_narrow,gold,0.95,training,"SOCK, 10 silent days",generator,idx_score3_narrow_seed0,10,2007,5.4309915296462385,12.139999050292312,-0.033178326641336575
+idx_score3_narrow,gold,0.95,training,SOCK,generator,idx_score3_narrow_seed1,0,2007,5.4309915296462385,12.001289748117918,1.109781594730408
+idx_score3_narrow,gold,0.95,training,"SOCK, 10 silent days",generator,idx_score3_narrow_seed1,10,2007,5.082212257100149,12.137239364495494,-0.010438609752161376
+idx_score3_narrow,gold,0.95,training,SOCK,generator,idx_score3_narrow_seed2,0,2007,4.882909815645242,12.04982292435878,0.7098698769824829
+idx_score3_narrow,gold,0.95,training,"SOCK, 10 silent days",generator,idx_score3_narrow_seed2,10,2007,5.4808171400099654,12.028270394472615,0.8874619885272605
+idx_score3_narrow,gold,0.95,choosing 2017-2018,"replayed history, training years",reference,,0,501,0.998003992015968,9.158673823277791,0.0
+idx_score3_narrow,gold,0.95,choosing 2017-2018,"replayed history, last 250 days",reference,,0,501,4.39121756487026,7.468985290143256,18.449052403635157
+idx_score3_narrow,gold,0.95,choosing 2017-2018,GARCH,reference,,0,501,2.9940119760479043,7.7878978891708615,14.966969678764519
+idx_score3_narrow,gold,0.95,choosing 2017-2018,CAViaR,reference,,0,501,2.9940119760479043,7.731356047396278,15.584328074374977
+idx_score3_narrow,gold,0.95,choosing 2017-2018,linear model on the 5 days,reference,,0,501,1.996007984031936,8.528336442197993,6.882408886292302
+idx_score3_narrow,gold,0.95,choosing 2017-2018,small network on the 5 days,reference,,0,501,1.3972055888223553,8.676601364263004,5.263561824743079
+idx_score3_narrow,gold,0.95,choosing 2017-2018,SOCK,generator,idx_score3_narrow_seed0,0,501,0.7984031936127743,8.916776525193619,2.6411825855110482
+idx_score3_narrow,gold,0.95,choosing 2017-2018,"SOCK, 10 silent days",generator,idx_score3_narrow_seed0,10,501,0.998003992015968,8.914826697802097,2.6624719930076535
+idx_score3_narrow,gold,0.95,choosing 2017-2018,SOCK,generator,idx_score3_narrow_seed1,0,501,1.1976047904191618,8.769505180893992,4.249181157589477
+idx_score3_narrow,gold,0.95,choosing 2017-2018,"SOCK, 10 silent days",generator,idx_score3_narrow_seed1,10,501,1.1976047904191618,8.8515860770846,3.352971752446232
+idx_score3_narrow,gold,0.95,choosing 2017-2018,SOCK,generator,idx_score3_narrow_seed2,0,501,0.998003992015968,8.921230480190324,2.5925515819111067
+idx_score3_narrow,gold,0.95,choosing 2017-2018,"SOCK, 10 silent days",generator,idx_score3_narrow_seed2,10,501,0.998003992015968,8.817840094944119,3.7214310162177133
+idx_score3_narrow,gold,0.95,judging 2019-2024,"replayed history, training years",reference,,0,1510,2.980132450331126,10.964658780347756,0.0
+idx_score3_narrow,gold,0.95,judging 2019-2024,"replayed history, last 250 days",reference,,0,1510,5.496688741721854,11.022182528586717,-0.5246287129524019
+idx_score3_narrow,gold,0.95,judging 2019-2024,GARCH,reference,,0,1510,4.900662251655629,10.308134231149698,5.987642318379893
+idx_score3_narrow,gold,0.95,judging 2019-2024,CAViaR,reference,,0,1510,5.099337748344371,10.426551384976644,4.907652906952064
+idx_score3_narrow,gold,0.95,judging 2019-2024,linear model on the 5 days,reference,,0,1510,5.231788079470199,10.721251121219318,2.2199291743095984
+idx_score3_narrow,gold,0.95,judging 2019-2024,small network on the 5 days,reference,,0,1510,4.437086092715232,10.918951065069914,0.4168640009095892
+idx_score3_narrow,gold,0.95,judging 2019-2024,SOCK,generator,idx_score3_narrow_seed0,0,1510,4.039735099337748,10.899092406663677,0.5979791528177403
+idx_score3_narrow,gold,0.95,judging 2019-2024,"SOCK, 10 silent days",generator,idx_score3_narrow_seed0,10,1510,3.708609271523179,10.839768665286522,1.139024182723114
+idx_score3_narrow,gold,0.95,judging 2019-2024,SOCK,generator,idx_score3_narrow_seed1,0,1510,3.576158940397351,10.840093418988515,1.13606236048589
+idx_score3_narrow,gold,0.95,judging 2019-2024,"SOCK, 10 silent days",generator,idx_score3_narrow_seed1,10,1510,3.774834437086093,10.915024272638759,0.452677175854832
+idx_score3_narrow,gold,0.95,judging 2019-2024,SOCK,generator,idx_score3_narrow_seed2,0,1510,3.5099337748344372,10.998675654960174,-0.3102410690005941
+idx_score3_narrow,gold,0.95,judging 2019-2024,"SOCK, 10 silent days",generator,idx_score3_narrow_seed2,10,1510,3.90728476821192,10.838761265513288,1.1482118810675401
+idx_score3_narrow,gold,0.95,test,"replayed history, training years",reference,,0,2011,2.486325211337643,10.514734134155786,0.0
+idx_score3_narrow,gold,0.95,test,"replayed history, last 250 days",reference,,0,2011,5.22128294380905,10.136975260332031,3.5926621539260073
+idx_score3_narrow,gold,0.95,test,GARCH,reference,,0,2011,4.4256588761810045,9.680268290159447,7.936157332648886
+idx_score3_narrow,gold,0.95,test,CAViaR,reference,,0,2011,4.574838388861263,9.75509794682261,7.224492580041497
+idx_score3_narrow,gold,0.95,test,linear model on the 5 days,reference,,0,2011,4.4256588761810045,10.174930756132454,3.2316877791471965
+idx_score3_narrow,gold,0.95,test,small network on the 5 days,reference,,0,2011,3.6797613127797115,10.360314963575997,1.4685979560641327
+idx_score3_narrow,gold,0.95,test,SOCK,generator,idx_score3_narrow_seed0,0,2011,3.2322227747389363,10.405238474979686,1.0413545200388508
+idx_score3_narrow,gold,0.95,test,"SOCK, 10 silent days",generator,idx_score3_narrow_seed0,10,2011,3.0333167578319244,10.360208284525855,1.4696125233254587
+idx_score3_narrow,gold,0.95,test,SOCK,generator,idx_score3_narrow_seed1,0,2011,2.9835902536051715,10.32424821397342,1.8116094782044678
+idx_score3_narrow,gold,0.95,test,"SOCK, 10 silent days",generator,idx_score3_narrow_seed1,10,2011,3.13276976628543,10.400960356192893,1.0820414145642832
+idx_score3_narrow,gold,0.95,test,SOCK,generator,idx_score3_narrow_seed2,0,2011,2.8841372451516656,10.481122182777332,0.3196652521081811
+idx_score3_narrow,gold,0.95,test,"SOCK, 10 silent days",generator,idx_score3_narrow_seed2,10,2011,3.182496270512183,10.335289606410777,1.706600713394224

@@ -1,0 +1,29 @@
+{
+ "dataset": "st",
+ "markets": [
+  "pg",
+  "nsrgy",
+  "ko",
+  "ul"
+ ],
+ "futures": 1000,
+ "every": 1,
+ "days": [
+  1,
+  2,
+  3,
+  5,
+  10,
+  20
+ ],
+ "silent_days": 10,
+ "generators": [
+  "st_seed0",
+  "st_seed1",
+  "st_seed2"
+ ],
+ "scored_training_days": 2009,
+ "scored_test_days": 2012,
+ "first_test_day": "2017-01-03",
+ "last_test_day": "2024-12-31"
+}

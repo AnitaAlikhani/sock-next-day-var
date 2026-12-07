@@ -1,0 +1,145 @@
+DATA SET ph: lower line (5%)
+
+--- pfe ---
+check 1 and 5, test years (breaks: 5 is right; place: 0 = replayed history, 100 = GARCH)
+                          method  seeds  breaks_min  breaks_max  qs_bp  better_than_history_pct  place_min  place_max
+replayed history, training years      1        6.71        6.71  17.59                     0.00       0.00       0.00
+ replayed history, last 250 days      1        5.82        5.82  17.31                     1.55      17.06      17.06
+                           GARCH      1        5.42        5.42  15.99                     9.09     100.00     100.00
+                          CAViaR      1        5.32        5.32  16.18                     7.99      87.84      87.84
+      linear model on the 5 days      1        7.46        7.46  17.40                     1.04      11.49      11.49
+     small network on the 5 days      1        6.01        6.01  17.04                     3.13      34.39      34.39
+                            SOCK      3       17.05       20.13  30.28                   -72.19    -898.71    -725.45
+            SOCK, 10 silent days      3        7.75        9.64  18.54                    -5.41     -61.72     -55.92
+check 2, breaks in % by day of the path, training years
+day         1     2     3    5    10   20
+gen                                      
+ph_seed0  18.1  15.8  11.8  8.2  8.0  7.0
+ph_seed1  17.0  13.6  11.7  9.3  6.8  6.4
+ph_seed2  14.9  10.9  11.4  8.7  6.6  6.4
+check 2, breaks in % by day of the path, test years
+day         1     2     3     5     10   20
+gen                                        
+ph_seed0  20.1  20.2  14.6  11.4  10.7  9.4
+ph_seed1  20.1  16.9  14.1  11.6   8.4  8.4
+ph_seed2  17.0  14.1  13.7  11.2   8.0  7.7
+R1 the first day is off (test years, every seed outside 3.5 to 6.5%): YES  [20.1, 20.1, 17.0]
+R2 the fault sits at the start (training years: day 1 outside, day 10 and 20 inside, every seed): NO
+R3 ten silent days repair the count (training years, every seed inside): NO  [7.5, 6.0, 6.5]
+R4 usable information about tomorrow, as trained (place above 30% in every seed): NO  [-725, -757, -899]
+R4 usable information about tomorrow, with 10 silent days (place above 30% in every seed): NO  [-61, -62, -56]
+
+--- jnj ---
+check 1 and 5, test years (breaks: 5 is right; place: 0 = replayed history, 100 = GARCH)
+                          method  seeds  breaks_min  breaks_max  qs_bp  better_than_history_pct  place_min  place_max
+replayed history, training years      1        6.31        6.31  14.42                     0.00        NaN        NaN
+ replayed history, last 250 days      1        5.42        5.42  14.53                    -0.74        NaN        NaN
+                           GARCH      1        6.36        6.36  13.34                     7.50        NaN        NaN
+                          CAViaR      1        6.16        6.16  13.28                     7.87        NaN        NaN
+      linear model on the 5 days      1        8.25        8.25  14.26                     1.12        NaN        NaN
+     small network on the 5 days      1        5.77        5.77  13.98                     3.07        NaN        NaN
+                            SOCK      3       19.23       21.12  23.81                   -65.09        NaN        NaN
+            SOCK, 10 silent days      3        8.25        9.84  15.55                    -7.81        NaN        NaN
+check 2, breaks in % by day of the path, training years
+day         1     2     3    5    10   20
+gen                                      
+ph_seed0  17.4  11.9  10.7  7.3  7.2  6.3
+ph_seed1  17.6  12.3   9.5  6.8  7.0  6.3
+ph_seed2  15.0  11.3   9.5  7.2  6.5  5.5
+check 2, breaks in % by day of the path, test years
+day         1     2     3     5     10   20
+gen                                        
+ph_seed0  20.6  15.9  14.2  11.1  10.5  8.0
+ph_seed1  21.1  15.9  12.1   9.8   9.0  7.3
+ph_seed2  19.2  14.1  12.7   9.2   9.0  7.2
+R1 the first day is off (test years, every seed outside 3.5 to 6.5%): YES  [20.6, 21.1, 19.2]
+R2 the fault sits at the start (training years: day 1 outside, day 10 and 20 inside, every seed): NO
+R3 ten silent days repair the count (training years, every seed inside): NO  [7.2, 6.8, 6.2]
+R4 not read: GARCH is not clearly better than replayed history for this market on the test years, so the scale does not exist
+
+--- azn ---
+check 1 and 5, test years (breaks: 5 is right; place: 0 = replayed history, 100 = GARCH)
+                          method  seeds  breaks_min  breaks_max  qs_bp  better_than_history_pct  place_min  place_max
+replayed history, training years      1        5.32        5.32  18.82                     0.00        NaN        NaN
+ replayed history, last 250 days      1        5.17        5.17  18.76                     0.30        NaN        NaN
+                           GARCH      1        5.57        5.57  18.44                     2.03        NaN        NaN
+                          CAViaR      1        5.52        5.52  18.06                     4.03        NaN        NaN
+      linear model on the 5 days      1        6.26        6.26  18.95                    -0.68        NaN        NaN
+     small network on the 5 days      1        5.32        5.32  18.80                     0.14        NaN        NaN
+                            SOCK      3       19.68       27.09  49.23                  -161.59        NaN        NaN
+            SOCK, 10 silent days      3        5.96        6.31  19.55                    -3.90        NaN        NaN
+check 2, breaks in % by day of the path, training years
+day         1     2     3    5    10   20
+gen                                      
+ph_seed0  21.0  11.7  10.0  8.7  7.3  6.1
+ph_seed1  24.2  15.0  13.5  8.1  6.8  5.6
+ph_seed2  15.9  14.2  14.8  8.0  6.6  5.6
+check 2, breaks in % by day of the path, test years
+day         1     2     3    5    10   20
+gen                                      
+ph_seed0  23.7  12.5  10.9  9.4  7.9  6.4
+ph_seed1  27.1  16.5  14.2  8.6  6.8  5.8
+ph_seed2  19.7  15.1  15.9  9.3  6.6  6.2
+R1 the first day is off (test years, every seed outside 3.5 to 6.5%): YES  [23.7, 27.1, 19.7]
+R2 the fault sits at the start (training years: day 1 outside, day 10 and 20 inside, every seed): NO
+R3 ten silent days repair the count (training years, every seed inside): YES  [6.3, 5.7, 6.1]
+R4 not read: GARCH is not clearly better than replayed history for this market on the test years, so the scale does not exist
+
+--- nvs ---
+check 1 and 5, test years (breaks: 5 is right; place: 0 = replayed history, 100 = GARCH)
+                          method  seeds  breaks_min  breaks_max  qs_bp  better_than_history_pct  place_min  place_max
+replayed history, training years      1        4.82        4.82  13.86                     0.00        NaN        NaN
+ replayed history, last 250 days      1        5.47        5.47  13.95                    -0.65        NaN        NaN
+                           GARCH      1        5.37        5.37  13.43                     3.12        NaN        NaN
+                          CAViaR      1        5.22        5.22  13.09                     5.58        NaN        NaN
+      linear model on the 5 days      1        6.21        6.21  14.30                    -3.18        NaN        NaN
+     small network on the 5 days      1        4.57        4.57  13.58                     2.03        NaN        NaN
+                            SOCK      3       12.92       16.80  19.98                   -44.18        NaN        NaN
+            SOCK, 10 silent days      3        5.32        6.01  14.16                    -2.16        NaN        NaN
+check 2, breaks in % by day of the path, training years
+day         1     2     3    5    10   20
+gen                                      
+ph_seed0  15.8  11.7   9.0  6.6  6.6  5.6
+ph_seed1  15.5  12.5   9.8  6.7  6.0  5.1
+ph_seed2  12.5  13.4  11.1  7.4  5.4  4.6
+check 2, breaks in % by day of the path, test years
+day         1     2     3    5    10   20
+gen                                      
+ph_seed0  16.8  12.4   9.5  7.2  7.0  5.4
+ph_seed1  16.5  11.7   9.9  7.4  6.0  5.5
+ph_seed2  12.9  13.4  12.0  8.2  5.8  5.3
+R1 the first day is off (test years, every seed outside 3.5 to 6.5%): YES  [16.8, 16.5, 12.9]
+R2 the fault sits at the start (training years: day 1 outside, day 10 and 20 inside, every seed): NO
+R3 ten silent days repair the count (training years, every seed inside): YES  [6.0, 4.9, 5.0]
+R4 not read: GARCH is not clearly better than replayed history for this market on the test years, so the scale does not exist
+
+--- the generators themselves ---
+check 3, the memory by day (as trained): share fixed by the 5 known days / distance to the memories of day 40
+day                0            1           2           3           5           10          20          40          64
+gen                                                                                                                   
+ph_seed0  0.99 / 18.4   0.9 / 10.8  0.81 / 6.4  0.73 / 4.1  0.62 / 2.3  0.52 / 1.5  0.45 / 1.2  0.38 / 1.0  0.34 / 0.9
+ph_seed1   1.0 / 18.5  0.93 / 11.1  0.83 / 4.9  0.76 / 3.3  0.67 / 2.3  0.59 / 1.6  0.49 / 1.2  0.38 / 1.0  0.29 / 0.9
+ph_seed2  0.98 / 15.6   0.88 / 8.8  0.77 / 5.9  0.69 / 4.6  0.58 / 3.4  0.46 / 1.8  0.36 / 1.2   0.3 / 1.0  0.25 / 1.0
+check 4, share of the spread fixed by the 5 known days (1-day return / 64-day total)
+market                        azn          jnj          nvs          pfe
+gen      silent_days                                                    
+ph_seed0 0             0.7 / 0.25  0.35 / 0.17   0.2 / 0.17  0.59 / 0.24
+         10           0.02 / 0.25  0.02 / 0.14  0.01 / 0.13  0.01 / 0.23
+ph_seed1 0            0.84 / 0.26  0.45 / 0.25  0.43 / 0.22  0.67 / 0.24
+         10           0.02 / 0.26  0.02 / 0.23  0.01 / 0.18  0.01 / 0.18
+ph_seed2 0            0.59 / 0.23  0.34 / 0.15  0.31 / 0.09  0.63 / 0.16
+         10           0.02 / 0.17   0.01 / 0.1  0.01 / 0.08  0.01 / 0.13
+check 6, realism scores of the public code (smaller is better)
+     gen  silent_days   period    acf    ccf     es  paths
+ph_seed0            0 training 0.0141 0.0094 0.0319   1946
+ph_seed0            0     test 0.0240 0.0529 0.1675   1944
+ph_seed0           10 training 0.0144 0.0065 0.0367   1946
+ph_seed0           10     test 0.0228 0.0519 0.1774   1944
+ph_seed1            0 training 0.0131 0.0115 0.0329   1946
+ph_seed1            0     test 0.0251 0.0527 0.1695   1944
+ph_seed1           10 training 0.0140 0.0092 0.0443   1946
+ph_seed1           10     test 0.0251 0.0512 0.1787   1944
+ph_seed2            0 training 0.0151 0.0119 0.0426   1946
+ph_seed2            0     test 0.0235 0.0522 0.1822   1944
+ph_seed2           10 training 0.0151 0.0099 0.0484   1946
+ph_seed2           10     test 0.0230 0.0531 0.1838   1944

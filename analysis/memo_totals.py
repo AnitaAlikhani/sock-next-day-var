@@ -1,0 +1,76 @@
+"""Has the generator learned the training paths by heart?
+
+For every real day, the generator is shown the 5 days before it and writes M futures of 64 days. For horizons of 1, 5,
+20 and 64 days we take the MIDDLE (mean) of the generated total return and compare it with the total that really followed.
+If the middle follows the real total on TRAINING days (which the generator has seen) but not on TEST days, the generator
+has stored the one real path that followed each 5 known days, instead of the range of what could happen.
+
+  python memo_totals.py RESULTS_FOLDER PROJECT_SRC SOCK_REPO OUT_CSV M run1 run2 ...
+"""
+import os, sys, time
+
+NEW, SRC, REPO, OUTCSV, M = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4], int(sys.argv[5])
+RUNS = sys.argv[6:]
+sys.path.insert(0, SRC)
+
+import numpy as np
+import pandas as pd
+import torch
+
+import jt_common as jc
+
+torch.set_num_threads(2)
+NC = jc.N_COND
+HS = [1, 5, 20, 64]
+
+
+def corr(a, b):
+    return float(np.corrcoef(a, b)[0, 1])
+
+
+rows = []
+for run in RUNS:
+    t0 = time.time()
+    s = run.split("_seed")[0]
+    z = np.load(os.path.join(NEW, "results", s, "sock_lines.npz"), allow_pickle=False)
+    mk = [str(m) for m in z["markets"]]
+    ret = pd.read_csv(os.path.join(NEW, "data", f"{s}_returns.csv")); ret = ret.set_index(ret.columns[0])
+    R = ret[mk].values; ntr = int((ret.index <= "2016-12-31").sum())
+    g, mean, scale, cfg = jc.load_gen(REPO, os.path.join(NEW, "runs", run, "generator_final.pt"), device="cpu")
+    g.settle = 0
+    Z = torch.tensor((R - mean) / scale, dtype=torch.float32)
+    origins = z["origins"]; te = z["is_test"]
+    sc, mu = torch.tensor(scale, dtype=torch.float32), torch.tensor(mean, dtype=torch.float32)
+    torch.manual_seed(20261206)
+    cm = {h: [] for h in HS}; cv = {h: [] for h in HS}
+    with torch.no_grad():
+        for i in range(0, len(origins), 200):
+            oo = origins[i:i + 200]
+            ctx = torch.stack([Z[o - NC:o] for o in oo])
+            x = g(ctx.repeat_interleave(M, dim=0), n_steps=64)[:, NC:]
+            x = x.reshape(len(oo), M, 64, len(mk)) * sc + mu
+            cs = x.cumsum(dim=2)
+            for h in HS:
+                tot = cs[:, :, h - 1]                       # [origin, future, market]
+                cm[h].append(tot.mean(1).numpy()); cv[h].append(tot.var(1).numpy())
+    for h in HS:
+        mid = np.concatenate(cm[h]); wv = np.concatenate(cv[h])
+        csum = np.vstack([np.zeros((1, R.shape[1])), np.cumsum(R, axis=0)])
+        for per, sel, end in (("training", ~te, ntr), ("test", te, len(R))):
+            ok = sel & (origins + h <= end)
+            real = csum[origins[ok] + h] - csum[origins[ok]]
+            for mi, m in enumerate(mk):
+                a, b = mid[ok, mi], real[:, mi]
+                rows.append(dict(run=run, set=s, market=m, days=h, period=per, n=int(ok.sum()), middle_follows_real=corr(a, b),
+                                 share_fixed_by_5_days=float(a.var() / (a.var() + wv[ok, mi].mean())),
+                                 sd_middle_over_sd_real=float(a.std() / b.std())))
+    print(f"{run}: {len(origins)} days x {M} futures x 64 days in {time.time() - t0:.0f} s", flush=True)
+    pd.DataFrame(rows).to_csv(OUTCSV, index=False)
+
+df = pd.DataFrame(rows)
+pd.set_option("display.width", 250); pd.set_option("display.max_rows", 500)
+p = df.pivot_table(index=["set", "run", "market"], columns=["days", "period"], values="middle_follows_real").round(2)
+print("\ncorrelation of the middle of the generated total with the real total that followed (by horizon in days, training | test)")
+print(p.to_string())
+q = df.groupby(["days", "period"]).middle_follows_real.agg(["mean", "min", "max"]).round(2)
+print("\nall markets of these generators together:"); print(q.to_string())

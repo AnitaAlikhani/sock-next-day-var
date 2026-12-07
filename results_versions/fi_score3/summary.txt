@@ -1,0 +1,118 @@
+DATA SET fi: lower line (5%)
+
+--- jpm ---
+check 1 and 5, test years (breaks: 5 is right; place: 0 = replayed history, 100 = GARCH)
+                          method  seeds  breaks_min  breaks_max  qs_bp  better_than_history_pct  place_min  place_max
+replayed history, training years      1        2.78        2.78  21.69                     0.00       0.00       0.00
+ replayed history, last 250 days      1        5.47        5.47  20.62                     4.94      29.75      29.75
+                           GARCH      1        5.07        5.07  18.09                    16.61     100.00     100.00
+                          CAViaR      1        4.57        4.57  17.98                    17.11     102.98     102.98
+      linear model on the 5 days      1        4.62        4.62  18.73                    13.65      82.19      82.19
+     small network on the 5 days      1        4.97        4.97  18.73                    13.62      82.03      82.03
+                            SOCK      1       23.71       23.71  49.46                  -128.05    -770.95    -770.95
+            SOCK, 10 silent days      1        8.20        8.20  20.92                     3.55      21.35      21.35
+check 2, breaks in % by day of the path, training years
+day               1    2    3     5    10   20
+gen                                           
+fi_score3_seed0  8.9  4.2  3.4  14.6  9.6  7.6
+check 2, breaks in % by day of the path, test years
+day                1     2     3     5    10   20
+gen                                              
+fi_score3_seed0  23.7  23.1  23.3  13.6  8.6  6.6
+R1 the first day is off (test years, every seed outside 3.5 to 6.5%): YES  [23.7]
+R2 the fault sits at the start (training years: day 1 outside, day 10 and 20 inside, every seed): NO
+R3 ten silent days repair the count (training years, every seed inside): NO  [9.5]
+R4 usable information about tomorrow, as trained (place above 30% in every seed): NO  [-771]
+R4 usable information about tomorrow, with 10 silent days (place above 30% in every seed): NO  [21]
+
+--- db ---
+check 1 and 5, test years (breaks: 5 is right; place: 0 = replayed history, 100 = GARCH)
+                          method  seeds  breaks_min  breaks_max  qs_bp  better_than_history_pct  place_min  place_max
+replayed history, training years      1        3.28        3.28  30.32                     0.00       0.00       0.00
+ replayed history, last 250 days      1        4.67        4.67  30.05                     0.90      14.17      14.17
+                           GARCH      1        3.93        3.93  28.40                     6.33     100.00     100.00
+                          CAViaR      1        4.37        4.37  28.13                     7.24     114.30     114.30
+      linear model on the 5 days      1        4.87        4.87  28.63                     5.57      87.95      87.95
+     small network on the 5 days      1        3.18        3.18  29.49                     2.73      43.07      43.07
+                            SOCK      1       26.69       26.69  80.25                  -164.66   -2599.74   -2599.74
+            SOCK, 10 silent days      1        7.90        7.90  30.86                    -1.79     -28.21     -28.21
+check 2, breaks in % by day of the path, training years
+day               1    2    3     5    10   20
+gen                                           
+fi_score3_seed0  8.7  4.2  2.1  14.9  9.2  7.3
+check 2, breaks in % by day of the path, test years
+day                1     2     3     5    10   20
+gen                                              
+fi_score3_seed0  26.7  26.6  24.1  13.6  8.6  6.3
+R1 the first day is off (test years, every seed outside 3.5 to 6.5%): YES  [26.7]
+R2 the fault sits at the start (training years: day 1 outside, day 10 and 20 inside, every seed): NO
+R3 ten silent days repair the count (training years, every seed inside): NO  [9.2]
+R4 usable information about tomorrow, as trained (place above 30% in every seed): NO  [-2600]
+R4 usable information about tomorrow, with 10 silent days (place above 30% in every seed): NO  [-28]
+
+--- ubs ---
+check 1 and 5, test years (breaks: 5 is right; place: 0 = replayed history, 100 = GARCH)
+                          method  seeds  breaks_min  breaks_max  qs_bp  better_than_history_pct  place_min  place_max
+replayed history, training years      1        2.58        2.58  23.48                     0.00       0.00       0.00
+ replayed history, last 250 days      1        5.52        5.52  22.47                     4.31      45.86      45.86
+                           GARCH      1        3.43        3.43  21.27                     9.41     100.00     100.00
+                          CAViaR      1        4.17        4.17  20.65                    12.08     128.42     128.42
+      linear model on the 5 days      1        3.93        3.93  21.59                     8.04      85.53      85.53
+     small network on the 5 days      1        3.83        3.83  20.58                    12.38     131.60     131.60
+                            SOCK      1       26.24       26.24  59.39                  -152.90   -1625.73   -1625.73
+            SOCK, 10 silent days      1        7.65        7.65  23.18                     1.30      13.83      13.83
+check 2, breaks in % by day of the path, training years
+day               1    2    3     5    10   20
+gen                                           
+fi_score3_seed0  9.0  4.4  2.5  16.1  9.4  7.4
+check 2, breaks in % by day of the path, test years
+day                1     2     3     5    10   20
+gen                                              
+fi_score3_seed0  26.2  25.0  23.2  13.2  7.4  4.9
+R1 the first day is off (test years, every seed outside 3.5 to 6.5%): YES  [26.2]
+R2 the fault sits at the start (training years: day 1 outside, day 10 and 20 inside, every seed): NO
+R3 ten silent days repair the count (training years, every seed inside): NO  [9.3]
+R4 usable information about tomorrow, as trained (place above 30% in every seed): NO  [-1626]
+R4 usable information about tomorrow, with 10 silent days (place above 30% in every seed): NO  [14]
+
+--- hsbc ---
+check 1 and 5, test years (breaks: 5 is right; place: 0 = replayed history, 100 = GARCH)
+                          method  seeds  breaks_min  breaks_max  qs_bp  better_than_history_pct  place_min  place_max
+replayed history, training years      1        3.98        3.98  19.62                     0.00       0.00       0.00
+ replayed history, last 250 days      1        5.82        5.82  19.04                     2.96      39.86      39.86
+                           GARCH      1        4.67        4.67  18.16                     7.42     100.00     100.00
+                          CAViaR      1        5.22        5.22  17.87                     8.88     119.72     119.72
+      linear model on the 5 days      1        5.67        5.67  18.89                     3.72      50.13      50.13
+     small network on the 5 days      1        4.47        4.47  18.39                     6.26      84.31      84.31
+                            SOCK      1       25.50       25.50  47.63                  -142.82   -1924.63   -1924.63
+            SOCK, 10 silent days      1        8.75        8.75  20.64                    -5.21     -70.15     -70.15
+check 2, breaks in % by day of the path, training years
+day               1    2    3     5    10   20
+gen                                           
+fi_score3_seed0  7.8  3.8  2.8  16.8  9.3  6.3
+check 2, breaks in % by day of the path, test years
+day                1     2     3     5    10   20
+gen                                              
+fi_score3_seed0  25.5  24.5  24.4  15.4  9.7  6.4
+R1 the first day is off (test years, every seed outside 3.5 to 6.5%): YES  [25.5]
+R2 the fault sits at the start (training years: day 1 outside, day 10 and 20 inside, every seed): NO
+R3 ten silent days repair the count (training years, every seed inside): NO  [9.5]
+R4 usable information about tomorrow, as trained (place above 30% in every seed): NO  [-1925]
+R4 usable information about tomorrow, with 10 silent days (place above 30% in every seed): NO  [-70]
+
+--- the generators themselves ---
+check 3, the memory by day (as trained): share fixed by the 5 known days / distance to the memories of day 40
+day                       0            1             2            3            5           10          20          40          64
+gen                                                                                                                              
+fi_score3_seed0  1.0 / 799.7  1.0 / 253.5  0.99 / 116.1  0.98 / 62.4  0.95 / 16.6  0.86 / 4.2  0.77 / 1.6  0.73 / 1.0  0.71 / 0.9
+check 4, share of the spread fixed by the 5 known days (1-day return / 64-day total)
+market                                db         hsbc          jpm          ubs
+gen             silent_days                                                    
+fi_score3_seed0 0            0.92 / 0.66  0.91 / 0.52  0.92 / 0.54  0.92 / 0.54
+                10           0.24 / 0.67  0.25 / 0.51  0.33 / 0.56  0.26 / 0.54
+check 6, realism scores of the public code (smaller is better)
+            gen  silent_days   period    acf    ccf     es  paths
+fi_score3_seed0            0 training 0.0131 0.0215 0.0503   1946
+fi_score3_seed0            0     test 0.0243 0.0480 0.0732   1944
+fi_score3_seed0           10 training 0.0148 0.0145 0.0726   1946
+fi_score3_seed0           10     test 0.0258 0.0407 0.0836   1944

@@ -1,0 +1,27 @@
+{
+ "dataset": "fi",
+ "markets": [
+  "jpm",
+  "db",
+  "ubs",
+  "hsbc"
+ ],
+ "futures": 1000,
+ "every": 1,
+ "days": [
+  1,
+  2,
+  3,
+  5,
+  10,
+  20
+ ],
+ "silent_days": 10,
+ "generators": [
+  "fi_score3_narrow6_seed0"
+ ],
+ "scored_training_days": 2009,
+ "scored_test_days": 2012,
+ "first_test_day": "2017-01-03",
+ "last_test_day": "2024-12-31"
+}
