@@ -17,9 +17,8 @@ The public code of the authors is used unchanged, at one fixed version (see `thi
 
 | Path | What it is |
 |---|---|
-| `REPORT.pdf` | The written report (typeset with LaTeX) |
-| `REPORT.ipynb` | Computes every figure and table of the report from the tables in `results/` and `results_versions/`. It trains nothing |
-| `report/` | The LaTeX source of the report and its five figures |
+| `report/REPORT.pdf` | The written report |
+| `report/REPORT.ipynb` | Computes every figure and table of the report from the tables in `results/` and `results_versions/`. It trains nothing |
 | `SCORING.md` | How everything is scored: the eight checks, the reference methods, all settings, and the rules and pass marks of every round. Each part was written before the runs it judges. |
 | `notebooks/01_train_on_gpu.ipynb` | Launcher: data download, two-minute test, the 18 runs of the paper's method |
 | `notebooks/02_score_on_gpu.ipynb` | Launcher: the eight checks for the 18 generators |
@@ -129,10 +128,7 @@ were run, with their output. To run one again, copy it into this folder first. T
 for the final round, never run, and replaced by 07 when round 3 was put before the final round. Every script has
 `--quick` or small-size options for a look on a CPU.
 
-**The report.** `REPORT.ipynb` needs only pandas, numpy and matplotlib and no GPU. Open it from this folder and run all
-cells: it reads the tables in `results/` and `results_versions/`, trains nothing and takes under a minute. `REPORT.pdf`
-is typeset from `report/REPORT.tex` (pdfLaTeX, run twice). Its tables, its figures and the results quoted in its
-sentences are written into that file by a script, from the same code as the notebook.
+**The report.** `report/REPORT.ipynb` needs only pandas, numpy and matplotlib and no GPU. Open it and run all cells: it reads the tables in `results/` and `results_versions/`, trains nothing and takes under a minute. The tables, figures and results quoted in the sentences of `report/REPORT.pdf` come from the same code as the notebook.
 
 ## How the code was checked
 
@@ -144,8 +140,8 @@ sentences are written into that file by a script, from the same code as the note
   before the runs (same checksum), every run reached 100,000 steps, and the key numbers were recomputed from the saved
   day-by-day lines.
 - **The by-heart test gives the same numbers when repeated** (fixed random numbers).
-- **The report.** Every table, every figure and every result quoted in a sentence of `REPORT.pdf` is written by a script
-  from the tables that `REPORT.ipynb` computes. Settings, such as the 100,000 training steps, are typed.
+- **The report.** Every table, every figure and every result quoted in a sentence of `report/REPORT.pdf` is written by a script
+  from the tables that `report/REPORT.ipynb` computes. Settings, such as the 100,000 training steps, are typed.
 - **What was not tested before use:** anything on a GPU. Each notebook therefore begins with a short test run on the GPU.
 
 ## Use of an LLM
